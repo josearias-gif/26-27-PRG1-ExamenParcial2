@@ -109,7 +109,6 @@ public class Examen {
         } else if (eleccionUsuario.equalsIgnoreCase("D")) {
             posicionCursor[COLUMNA]++;
         } 
-
         return eleccionUsuario.equalsIgnoreCase("Q");
     }
 
@@ -117,5 +116,11 @@ public class Examen {
         final int FILA = 0;
         final int COLUMNA = 0;
         System.out.println("Posicion (" + posicionCursor[FILA] + "," + posicionCursor[COLUMNA] + ")");
+    }
+
+    static boolean ponerChincheta(int[] posicinCursor) {
+
+
+        return false;
     }
 }
